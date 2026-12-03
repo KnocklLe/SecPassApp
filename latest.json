@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "apk": "SecPass-1.3.0.apk",
-  "sha256": "db86977b5300b650d68b911c464a14ee1438bc267bd702a16292a2e9e213262b",
-  "notes": "Remplissage automatique, bilan de sécurité, corbeille et historique"
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apk": "SecPass-1.4.0.apk",
+  "sha256": "3084ff6a36db41c329ab531c6e8a029af1e51333c860602a51992a6d24a058cb",
+  "notes": "Double authentification, paramètres protégés, correctifs de sécurité"
 }
