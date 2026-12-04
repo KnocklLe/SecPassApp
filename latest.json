@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "apk": "SecPass-1.4.0.apk",
-  "sha256": "3084ff6a36db41c329ab531c6e8a029af1e51333c860602a51992a6d24a058cb",
-  "notes": "Double authentification, paramètres protégés, correctifs de sécurité"
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "apk": "SecPass-1.5.0.apk",
+  "sha256": "43eef26ff9d8d4ae1771402dac606aecba06563e8e889bda1ab66ed4f2fdcb9b",
+  "notes": "Chiffrement renforcé (Argon2id), clé de récupération, synchro protégée"
 }
