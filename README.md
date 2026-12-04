@@ -6,9 +6,9 @@
 
 **Tes mots de passe dans ta poche : chiffrés, ouverts d'un regard, remplis tout seuls.**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
+[![Version](https://img.shields.io/badge/version-1.5.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
 [![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-installation)
-[![Chiffrement](https://img.shields.io/badge/AES--256--GCM-scrypt-8c52ff?style=flat-square)](#-sécurité)
+[![Chiffrement](https://img.shields.io/badge/AES--256--GCM-Argon2id-8c52ff?style=flat-square)](#-sécurité)
 [![Hors ligne](https://img.shields.io/badge/fonctionne-hors%20ligne-15975a?style=flat-square)](#-fonctionnalités)
 
 ### [⬇️ Télécharger la dernière version](https://github.com/KnocklLe/SecPassApp/tree/updates)
@@ -117,7 +117,7 @@ La nouvelle version est téléchargée depuis ce dépôt, **vérifiée** (emprei
 
 | | |
 |---|---|
-| **Chiffrement** | AES-256-GCM (toute modification du coffre est détectée), clé dérivée du mot de passe maître avec **scrypt** (N=2¹⁷, r=8, p=1). |
+| **Chiffrement** | AES-256-GCM (toute modification du coffre est détectée). Clé principale aléatoire protégée par ton mot de passe maître via **Argon2id** (256 Mio, 4 passes) et, si tu veux, par une **clé de récupération** à garder hors ligne. |
 | **Mot de passe maître** | **Jamais enregistré**, nulle part. Il ne quitte jamais le téléphone. |
 | **Double authentification** | Facultative : code à 6 chiffres de ton appli d'authentification après le mot de passe maître, et pour importer / exporter. Le visage ou l'empreinte comptent déjà comme second facteur. 10 codes de secours si tu perds ton téléphone. Paramètres inaccessibles tant que le coffre est verrouillé. |
 | **Déverrouillage rapide** | La clé du coffre est gardée par la **puce de sécurité** du téléphone (Android Keystore), utilisable seulement téléphone déverrouillé et après la vérification d'Android. Expire au bout de 7 jours. |
@@ -199,4 +199,4 @@ Vérifie que : SecPass est bien le service de saisie automatique choisi dans And
 
 ---
 
-<p align="center"><sub>SecPass · AES-256-GCM + scrypt · fait maison 🔐</sub></p>
+<p align="center"><sub>SecPass · AES-256-GCM + Argon2id · fait maison 🔐</sub></p>
