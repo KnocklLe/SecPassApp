@@ -6,7 +6,7 @@
 
 **Tes mots de passe dans ta poche : chiffrés, ouverts d'un regard, remplis tout seuls.**
 
-[![Version](https://img.shields.io/badge/version-1.5.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
+[![Version](https://img.shields.io/badge/version-1.6.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
 [![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-installation)
 [![Chiffrement](https://img.shields.io/badge/AES--256--GCM-Argon2id-8c52ff?style=flat-square)](#-sécurité)
 [![Hors ligne](https://img.shields.io/badge/fonctionne-hors%20ligne-15975a?style=flat-square)](#-fonctionnalités)
@@ -34,6 +34,7 @@
 - Mot de passe maître redemandé **une fois par semaine** seulement
 - Verrouillage auto après 1 min en arrière-plan
 - **Double authentification** facultative (code d'appli), demandée avec le mot de passe maître
+- **Valide l'extension Chrome** : scanne son QR code, confirme avec ton empreinte
 
 ### ✍️ Remplir sans copier-coller
 - **Remplissage automatique** dans les applis et dans Chrome
@@ -77,7 +78,8 @@
 > Ensuite, dans **⚙ Paramètres** :
 > - coche **Déverrouillage rapide** pour ouvrir SecPass avec ton visage ou ton empreinte ;
 > - touche **Remplissage automatique › Activer** et choisis **SecPass** (voir plus bas) ;
-> - active la **Double authentification** si tu veux : touche **Ajouter à mon appli d'authentification**, entre le code, puis **note tes 10 codes de secours**.
+> - active la **Double authentification** si tu veux : touche **Ajouter à mon appli d'authentification**, entre le code, puis **note tes 10 codes de secours** ;
+> - pour valider l'extension Chrome par QR code : **Double authentification › Valider avec ce téléphone**.
 
 ## ✍️ Remplissage automatique
 
@@ -120,6 +122,7 @@ La nouvelle version est téléchargée depuis ce dépôt, **vérifiée** (emprei
 | **Chiffrement** | AES-256-GCM (toute modification du coffre est détectée). Clé principale aléatoire protégée par ton mot de passe maître via **Argon2id** (256 Mio, 4 passes) et, si tu veux, par une **clé de récupération** à garder hors ligne. |
 | **Mot de passe maître** | **Jamais enregistré**, nulle part. Il ne quitte jamais le téléphone. |
 | **Double authentification** | Facultative : code à 6 chiffres de ton appli d'authentification après le mot de passe maître, et pour importer / exporter. Le visage ou l'empreinte comptent déjà comme second facteur. 10 codes de secours si tu perds ton téléphone. Paramètres inaccessibles tant que le coffre est verrouillé. |
+| **Validation par QR code** | Le téléphone signe la demande de l'extension avec une clé qui **ne quitte jamais sa puce de sécurité**, après ton empreinte ou ton code. La réponse passe par ton dépôt GitHub privé, sans serveur. Valable 2 min, une seule fois, et seulement pour **ton** coffre. Ne valide que ce que tu viens de demander toi-même. |
 | **Déverrouillage rapide** | La clé du coffre est gardée par la **puce de sécurité** du téléphone (Android Keystore), utilisable seulement téléphone déverrouillé et après la vérification d'Android. Expire au bout de 7 jours. |
 | **Remplissage automatique** | Rien n'est rempli sans ton visage, ton empreinte ou ton code. Le service ne lit qu'une copie **chiffrée** du coffre. |
 | **Bilan des fuites** | Seuls les **5 premiers caractères** d'une empreinte SHA-1 de chaque mot de passe sont envoyés à [Have I Been Pwned](https://haveibeenpwned.com/Passwords) : impossible d'en déduire tes mots de passe. Vérification lancée uniquement quand tu touches *Vérifier*. |
@@ -136,7 +139,8 @@ La nouvelle version est téléchargée depuis ce dépôt, **vérifiée** (emprei
 |---|---|
 | Internet | Synchroniser avec ton dépôt GitHub privé, chercher les mises à jour, vérifier les fuites (sur demande). |
 | Installer des applis | Installer les mises à jour de SecPass (Android demande toujours ta confirmation). |
-| Biométrie | Déverrouillage rapide et remplissage automatique (fenêtre d'Android). |
+| Biométrie | Déverrouillage rapide, remplissage automatique et validation par QR code (fenêtre d'Android). |
+| Appareil photo | Scanner le QR code affiché par l'extension Chrome, seulement quand tu touches le bouton de scan. Aucune image n'est enregistrée ni envoyée. |
 | Service de saisie automatique | Proposer tes comptes dans les autres applis, si tu l'actives. |
 
 Pas de publicité, pas de statistiques, aucun serveur à nous : SecPass ne parle qu'à GitHub et, si tu le demandes, à Have I Been Pwned.
@@ -161,7 +165,7 @@ Un compte ajouté sur l'un apparaît sur les autres. Si deux appareils modifient
 <summary><b>J'ai oublié mon mot de passe maître.</b></summary>
 <br>
 
-Personne ne peut le retrouver, pas même SecPass : c'est ce qui rend ton coffre illisible pour les autres. Garde-le en tête (ou sur papier, en lieu sûr).
+Personne ne peut le retrouver, pas même SecPass. Si tu as créé une **clé de récupération** (⚙ › Clé de récupération), touche *Mot de passe oublié ?* sur l'écran verrouillé et choisis un nouveau mot de passe maître. Sinon, le coffre reste illisible.
 
 </details>
 
@@ -178,6 +182,8 @@ Ton coffre y est chiffré et SecPass se verrouille tout seul : sans ton mot de p
 <br>
 
 Au déverrouillage, entre un de tes **codes de secours** (`xxxx-xxxx`) à la place du code à 6 chiffres : chacun ne sert qu'une fois. Ensuite, dans **⚙ › Double authentification**, désactive-la puis réactive-la avec ta nouvelle appli d'authentification (ou crée de nouveaux codes de secours).
+
+Si ce téléphone validait aussi les QR codes de l'extension, retire-le : extension › ⚙ › **Double authentification** › *Valider avec un téléphone*, ou `python mdp.py a2f telephones`.
 
 </details>
 
