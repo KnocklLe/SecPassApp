@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "apk": "SecPass-1.5.0.apk",
-  "sha256": "43eef26ff9d8d4ae1771402dac606aecba06563e8e889bda1ab66ed4f2fdcb9b",
-  "notes": "Chiffrement renforcé (Argon2id), clé de récupération, synchro protégée"
+  "versionCode": 9,
+  "versionName": "1.6.0",
+  "apk": "SecPass-1.6.0.apk",
+  "sha256": "243074ec2b4d4ec75204546d3257c7e451dcf543342a5d5054f0071ed5f1b868",
+  "notes": "Valider l'extension Chrome en scannant son QR code (empreinte ou code du téléphone)"
 }
