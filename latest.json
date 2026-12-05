@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "apk": "SecPass-1.7.0.apk",
-  "sha256": "8fffc5e011fe71a87708f5a36a901e39677f6fd74875ae5d42aece33a4ff360b",
-  "notes": "Ouvrir l'extension Chrome avec le téléphone : scanne son QR code, confirme avec ton empreinte"
+  "versionCode": 11,
+  "versionName": "1.7.1",
+  "apk": "SecPass-1.7.1.apk",
+  "sha256": "59540687570c3e778a97aefd1881f34faf9e30f663f8b4dfb8bc2eae690227cf",
+  "notes": "Corrige « signature refusée par la puce de sécurité » en ouvrant l'extension avec le téléphone"
 }
