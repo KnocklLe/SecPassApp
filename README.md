@@ -6,7 +6,7 @@
 
 **Tes mots de passe dans ta poche : chiffrés, ouverts d'un regard, remplis tout seuls.**
 
-[![Version](https://img.shields.io/badge/version-1.6.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
+[![Version](https://img.shields.io/badge/version-1.7.0-3b6cff?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
 [![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-installation)
 [![Chiffrement](https://img.shields.io/badge/AES--256--GCM-Argon2id-8c52ff?style=flat-square)](#-sécurité)
 [![Hors ligne](https://img.shields.io/badge/fonctionne-hors%20ligne-15975a?style=flat-square)](#-fonctionnalités)
@@ -35,6 +35,7 @@
 - Verrouillage auto après 1 min en arrière-plan
 - **Double authentification** facultative (code d'appli), demandée avec le mot de passe maître
 - **Valide l'extension Chrome** : scanne son QR code, confirme avec ton empreinte
+- **Ouvre l'extension Chrome** sans son mot de passe maître : même geste, ton empreinte est exigée
 
 ### ✍️ Remplir sans copier-coller
 - **Remplissage automatique** dans les applis et dans Chrome
@@ -79,7 +80,8 @@
 > - coche **Déverrouillage rapide** pour ouvrir SecPass avec ton visage ou ton empreinte ;
 > - touche **Remplissage automatique › Activer** et choisis **SecPass** (voir plus bas) ;
 > - active la **Double authentification** si tu veux : touche **Ajouter à mon appli d'authentification**, entre le code, puis **note tes 10 codes de secours** ;
-> - pour valider l'extension Chrome par QR code : **Double authentification › Valider avec ce téléphone**.
+> - pour valider l'extension Chrome par QR code : **Double authentification › Valider avec ce téléphone** ;
+> - pour ouvrir l'extension avec ce téléphone : associe d'abord le navigateur dans l'extension (⚙ › **Ouvrir avec le téléphone**), puis synchronise ce téléphone.
 
 ## ✍️ Remplissage automatique
 
@@ -123,6 +125,7 @@ La nouvelle version est téléchargée depuis ce dépôt, **vérifiée** (emprei
 | **Mot de passe maître** | **Jamais enregistré**, nulle part. Il ne quitte jamais le téléphone. |
 | **Double authentification** | Facultative : code à 6 chiffres de ton appli d'authentification après le mot de passe maître, et pour importer / exporter. Le visage ou l'empreinte comptent déjà comme second facteur. 10 codes de secours si tu perds ton téléphone. Paramètres inaccessibles tant que le coffre est verrouillé. |
 | **Validation par QR code** | Le téléphone signe la demande de l'extension avec une clé qui **ne quitte jamais sa puce de sécurité**, après ton empreinte ou ton code. La réponse passe par ton dépôt GitHub privé, sans serveur. Valable 2 min, une seule fois, et seulement pour **ton** coffre. Ne valide que ce que tu viens de demander toi-même. |
+| **Ouvrir l'extension** | Le téléphone envoie la clé du coffre **chiffrée pour ce seul QR code** (clé éphémère que seul le navigateur possède), et seulement après ton empreinte ou ton code. La demande doit venir d'un navigateur que tu as associé (signature vérifiée), la réponse passe par un dépôt GitHub privé à part dont le jeton ne peut pas lire ton coffre. Sans ta validation, rien ne s'ouvre. |
 | **Déverrouillage rapide** | La clé du coffre est gardée par la **puce de sécurité** du téléphone (Android Keystore), utilisable seulement téléphone déverrouillé et après la vérification d'Android. Expire au bout de 7 jours. |
 | **Remplissage automatique** | Rien n'est rempli sans ton visage, ton empreinte ou ton code. Le service ne lit qu'une copie **chiffrée** du coffre. |
 | **Bilan des fuites** | Seuls les **5 premiers caractères** d'une empreinte SHA-1 de chaque mot de passe sont envoyés à [Have I Been Pwned](https://haveibeenpwned.com/Passwords) : impossible d'en déduire tes mots de passe. Vérification lancée uniquement quand tu touches *Vérifier*. |
@@ -183,7 +186,7 @@ Ton coffre y est chiffré et SecPass se verrouille tout seul : sans ton mot de p
 
 Au déverrouillage, entre un de tes **codes de secours** (`xxxx-xxxx`) à la place du code à 6 chiffres : chacun ne sert qu'une fois. Ensuite, dans **⚙ › Double authentification**, désactive-la puis réactive-la avec ta nouvelle appli d'authentification (ou crée de nouveaux codes de secours).
 
-Si ce téléphone validait aussi les QR codes de l'extension, retire-le : extension › ⚙ › **Double authentification** › *Valider avec un téléphone*, ou `python mdp.py a2f telephones`.
+Si ce téléphone validait aussi les QR codes de l'extension, retire-le : extension › ⚙ › **Double authentification** › *Valider avec un téléphone*, ou `python mdp.py a2f telephones`. Il ne pourra alors plus ouvrir l'extension non plus.
 
 </details>
 
