@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.10.0",
-  "apk": "SecPass-1.10.0.apk",
-  "sha256": "024517911975dcd2bff7d1ee1caef7ed8b5d529a2d153d195ddc4ba398b378ee",
-  "notes": "Nouvelle couleur Améthyste et nouvel écran Sécurité (score sur 100, à corriger)"
+  "versionCode": 15,
+  "versionName": "1.11.0",
+  "apk": "SecPass-1.11.0.apk",
+  "sha256": "9eda855a365eca402043c9f0f9d7859316e08d02f0a032e1e6eabd2051be5333",
+  "notes": "Jauge de sécurité : violette dès 75/100, orange en dessous, rouge sous 60 ou si un mot de passe est piraté."
 }
