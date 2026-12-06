@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.11.0",
-  "apk": "SecPass-1.11.0.apk",
-  "sha256": "9eda855a365eca402043c9f0f9d7859316e08d02f0a032e1e6eabd2051be5333",
-  "notes": "Jauge de sécurité : violette dès 75/100, orange en dessous, rouge sous 60 ou si un mot de passe est piraté."
+  "versionCode": 16,
+  "versionName": "1.12.0",
+  "apk": "SecPass-1.12.0.apk",
+  "sha256": "8e777da12fa3daceae5e23923d70fec664bdc1095ec80cfb7b879e13c7d75cf3",
+  "notes": "Rappel tous les 3 mois pour changer tes mots de passe, bouton Renouveler dans chaque compte, et nouvel onglet Historique (Sécurité) avec la date de chaque changement."
 }
