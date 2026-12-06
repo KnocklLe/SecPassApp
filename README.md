@@ -6,7 +6,7 @@
 
 **Tes mots de passe dans ta poche : chiffrés, ouverts d'un regard, remplis tout seuls.**
 
-[![Version](https://img.shields.io/badge/version-1.9.0-059669?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
+[![Version](https://img.shields.io/badge/version-1.10.0-6d3df0?style=flat-square)](https://github.com/KnocklLe/SecPassApp/tree/updates)
 [![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-installation)
 [![Chiffrement](https://img.shields.io/badge/AES--256--GCM-Argon2id-8c52ff?style=flat-square)](#-sécurité)
 [![Hors ligne](https://img.shields.io/badge/fonctionne-hors%20ligne-15975a?style=flat-square)](#-fonctionnalités)
