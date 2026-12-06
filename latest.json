@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.0",
-  "apk": "SecPass-1.9.0.apk",
-  "sha256": "e33a7a40d6d3dca0bc36feb3880af4a3ca755737c514a91dc5b9cd15a5fb0d9f",
-  "notes": "Comptes en tuiles colorées (style Mosaïque) et nouveau logo SecPass"
+  "versionCode": 14,
+  "versionName": "1.10.0",
+  "apk": "SecPass-1.10.0.apk",
+  "sha256": "024517911975dcd2bff7d1ee1caef7ed8b5d529a2d153d195ddc4ba398b378ee",
+  "notes": "Nouvelle couleur Améthyste et nouvel écran Sécurité (score sur 100, à corriger)"
 }
