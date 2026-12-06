@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.1",
-  "apk": "SecPass-1.7.1.apk",
-  "sha256": "59540687570c3e778a97aefd1881f34faf9e30f663f8b4dfb8bc2eae690227cf",
-  "notes": "Corrige « signature refusée par la puce de sécurité » en ouvrant l'extension avec le téléphone"
+  "versionCode": 12,
+  "versionName": "1.8.0",
+  "apk": "SecPass-1.8.0.apk",
+  "sha256": "b72a34c408f3f25a19129d6b735e6ac8d330695f5c22201487b987958e819e16",
+  "notes": "Nouveau design Émeraude : couleurs vert émeraude, cartes arrondies, onglets en bas (Coffre, Générateur, +, Sécurité, Réglages), nouvelle icône"
 }
