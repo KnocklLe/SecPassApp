@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.0",
-  "apk": "SecPass-1.8.0.apk",
-  "sha256": "b72a34c408f3f25a19129d6b735e6ac8d330695f5c22201487b987958e819e16",
-  "notes": "Nouveau design Émeraude : couleurs vert émeraude, cartes arrondies, onglets en bas (Coffre, Générateur, +, Sécurité, Réglages), nouvelle icône"
+  "versionCode": 13,
+  "versionName": "1.9.0",
+  "apk": "SecPass-1.9.0.apk",
+  "sha256": "e33a7a40d6d3dca0bc36feb3880af4a3ca755737c514a91dc5b9cd15a5fb0d9f",
+  "notes": "Comptes en tuiles colorées (style Mosaïque) et nouveau logo SecPass"
 }
