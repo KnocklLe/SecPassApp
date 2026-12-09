@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.12.0",
-  "apk": "SecPass-1.12.0.apk",
-  "sha256": "8e777da12fa3daceae5e23923d70fec664bdc1095ec80cfb7b879e13c7d75cf3",
-  "notes": "Rappel tous les 3 mois pour changer tes mots de passe, bouton Renouveler dans chaque compte, et nouvel onglet Historique (Sécurité) avec la date de chaque changement."
+  "versionCode": 17,
+  "versionName": "1.13.0",
+  "apk": "SecPass-1.13.0.apk",
+  "sha256": "7d15a6f105da00d0ab756518053b7acc1e88699fa66109375c0712a08b162d30",
+  "notes": "Icônes officielles des sites : chaque compte affiche le logo de son site (Netflix, Discord, GitHub…) à la place de la lettre. Seul le nom du site est demandé à DuckDuckGo ; les icônes sont gardées 30 jours sur le téléphone. Réglages › Icônes des sites pour les couper."
 }
