@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.13.0",
-  "apk": "SecPass-1.13.0.apk",
-  "sha256": "7d15a6f105da00d0ab756518053b7acc1e88699fa66109375c0712a08b162d30",
-  "notes": "Icônes officielles des sites : chaque compte affiche le logo de son site (Netflix, Discord, GitHub…) à la place de la lettre. Seul le nom du site est demandé à DuckDuckGo ; les icônes sont gardées 30 jours sur le téléphone. Réglages › Icônes des sites pour les couper."
+  "versionCode": 18,
+  "versionName": "1.14.0",
+  "apk": "SecPass-1.14.0.apk",
+  "sha256": "8026ba487548f57bd6e4e4507a8f57b2412790abf2f87cce9ae11def9815523d",
+  "notes": "Nouveau design « Argile & Sauge » : couleurs terre cuite et sauge, comptes en galets sur 2 colonnes, barre du bas flottante, nouveau logo clé."
 }
